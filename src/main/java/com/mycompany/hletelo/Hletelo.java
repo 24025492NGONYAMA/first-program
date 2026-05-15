@@ -11,6 +11,6 @@ package com.mycompany.hletelo;
 public class Hletelo {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        System.out.println("hletelo");
     }
 }
